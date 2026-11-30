@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Mural – Municipal Disaster Risk &amp; Industry 5.0 | Barranquilla (UNAD 203428682)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="title-block">
+        <span class="badge-unad">UNAD · 203428682</span>
+        <div>
+          <h1>Barranquilla Municipal Disaster Risk &amp; Industry 5.0 Mural</h1>
+          <p class="subtitle">Phase 3 Step 1 · Author: Marcelo Augusto Barraza Santiago (Leader, Group 203428682_1)</p>
+        </div>
+      </div>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="Filter cards (e.g., arroyos, UNGRD, IoT)..." aria-label="Filter mural cards" />
+      </div>
+    </div>
+
+    <nav class="filter-bar" aria-label="Mural categories">
+      <button class="tab-btn active" data-cat="all">All Pillars (18)</button>
+      <button class="tab-btn" data-cat="figures">Figures &amp; Data</button>
+      <button class="tab-btn" data-cat="cases">Recent Cases</button>
+      <button class="tab-btn" data-cat="vulnerabilities">Vulnerabilities</button>
+      <button class="tab-btn" data-cat="actors">Actors</button>
+      <button class="tab-btn" data-cat="capacities">Municipal Capacities</button>
+      <button class="tab-btn" data-cat="industry50">Industry 5.0</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="kpi-strip" aria-label="Key Municipal Risk Metrics">
+      <div class="kpi-card">
+        <span class="kpi-label">District Population</span>
+        <strong class="kpi-val">1.32M</strong>
+        <span class="kpi-note">Caribbean &amp; Magdalena Delta</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Urban Flash Channels</span>
+        <strong class="kpi-val">30+ Arroyos</strong>
+        <span class="kpi-note">Peak rain runoff risk</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Hydromet Share (CONPES 4058)</span>
+        <strong class="kpi-val">&gt;80%</strong>
+        <span class="kpi-note">National climate-linked events</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Logistics Assets</span>
+        <strong class="kpi-val">Tri-Modal</strong>
+        <span class="kpi-note">Maritime · Fluvial · Air</span>
+      </div>
+    </section>
+
+    <section id="muralGrid" class="mural-grid" aria-live="polite"></section>
+
+    <section class="summary-bar">
+      <div>
+        <h2>Add Community / Peer Observation Note</h2>
+        <p class="muted">Interactive Web 2.0 board contribution stored locally in your browser session.</p>
+      </div>
+      <form id="noteForm" class="note-form">
+        <select id="noteCat" required>
+          <option value="figures">Figures &amp; Data</option>
+          <option value="cases">Recent Cases</option>
+          <option value="vulnerabilities">Vulnerabilities</option>
+          <option value="actors">Actors</option>
+          <option value="capacities">Municipal Capacities</option>
+          <option value="industry50">Industry 5.0</option>
+        </select>
+        <input type="text" id="noteTitle" placeholder="Card title..." required maxlength="70" />
+        <input type="text" id="noteBody" placeholder="Concise evidence or observation..." required maxlength="220" />
+        <button type="submit" class="btn-primary">Pin to Mural</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Course: Humanitarian Smart Cities (203428682) · UNAD ECBTI · Sources: PMGRD Barranquilla, Law 1523/2012, DNP CONPES 4058 (2021), UNGRD PNGRD (2024), Arias-Aranda et al. (2021), Macias Moreira (2023), WEF (2024).</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
