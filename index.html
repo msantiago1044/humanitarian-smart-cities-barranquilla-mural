@@ -3,88 +3,160 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digital Mural – Municipal Disaster Risk &amp; Industry 5.0 | Barranquilla (UNAD 203428682)</title>
+  <title>Barranquilla DRM &amp; Industry 5.0 · Municipal Risk Mural</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <div class="title-block">
-        <span class="badge-unad">UNAD · 203428682</span>
-        <div>
-          <h1>Barranquilla Municipal Disaster Risk &amp; Industry 5.0 Mural</h1>
-          <p class="subtitle">Phase 3 Step 1 · Author: Marcelo Augusto Barraza Santiago (Leader, Group 203428682_1)</p>
-        </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" stroke="#0F3D6E" stroke-width="1.6" />
+          <path d="M6.5 14.5C8.5 11.5 10.5 11.5 12 13.5C13.5 15.5 15.5 15.5 17.5 12.5" stroke="#0F3D6E" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="17.5" cy="7.5" r="2" fill="#B45309" />
+        </svg>
+        <span class="brand-name">Barranquilla DRM</span>
+        <span class="coord-chip">10.97°N · 74.78°W</span>
       </div>
-      <div class="search-box">
-        <input type="search" id="searchInput" placeholder="Filter cards (e.g., arroyos, UNGRD, IoT)..." aria-label="Filter mural cards" />
+
+      <div class="topbar-controls">
+        <div class="view-switch" role="group" aria-label="Layout view">
+          <button type="button" class="view-btn active" data-view="board">Board</button>
+          <button type="button" class="view-btn" data-view="focus">Focus</button>
+        </div>
+        <div class="search-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20L16.2 16.2" stroke-linecap="round" />
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search mural..." aria-label="Search mural cards" />
+        </div>
+        <button type="button" id="openAddModalBtn" class="btn-add">+ Add Pin</button>
       </div>
     </div>
-
-    <nav class="filter-bar" aria-label="Mural categories">
-      <button class="tab-btn active" data-cat="all">All Pillars (18)</button>
-      <button class="tab-btn" data-cat="figures">Figures &amp; Data</button>
-      <button class="tab-btn" data-cat="cases">Recent Cases</button>
-      <button class="tab-btn" data-cat="vulnerabilities">Vulnerabilities</button>
-      <button class="tab-btn" data-cat="actors">Actors</button>
-      <button class="tab-btn" data-cat="capacities">Municipal Capacities</button>
-      <button class="tab-btn" data-cat="industry50">Industry 5.0</button>
-    </nav>
   </header>
 
-  <main class="container">
-    <section class="kpi-strip" aria-label="Key Municipal Risk Metrics">
-      <div class="kpi-card">
-        <span class="kpi-label">District Population</span>
-        <strong class="kpi-val">1.32M</strong>
-        <span class="kpi-note">Caribbean &amp; Magdalena Delta</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-label">Urban Flash Channels</span>
-        <strong class="kpi-val">30+ Arroyos</strong>
-        <span class="kpi-note">Peak rain runoff risk</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-label">Hydromet Share (CONPES 4058)</span>
-        <strong class="kpi-val">&gt;80%</strong>
-        <span class="kpi-note">National climate-linked events</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-label">Logistics Assets</span>
-        <strong class="kpi-val">Tri-Modal</strong>
-        <span class="kpi-note">Maritime · Fluvial · Air</span>
-      </div>
-    </section>
+  <section class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-copy">
+        <div class="eyebrow">UNAD · Humanitarian Smart Cities (203428682) · Phase 3 Digital Mural</div>
+        <h1>Municipal Disaster Risk &amp; Industry 5.0 Humanitarian Logistics</h1>
+        <p class="byline">Curated by Marcelo Augusto Barraza Santiago (Leader, Group 203428682_1) · Barranquilla, Atlántico</p>
 
-    <section id="muralGrid" class="mural-grid" aria-live="polite"></section>
-
-    <section class="summary-bar">
-      <div>
-        <h2>Add Community / Peer Observation Note</h2>
-        <p class="muted">Interactive Web 2.0 board contribution stored locally in your browser session.</p>
+        <dl class="metrics-strip">
+          <div class="metric-item">
+            <dt>District Population</dt>
+            <dd>1.32M</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Urban Arroyos</dt>
+            <dd>30+</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Hydromet Share</dt>
+            <dd>&gt;80%</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Logistics Hub</dt>
+            <dd>Tri-Modal</dd>
+          </div>
+        </dl>
       </div>
-      <form id="noteForm" class="note-form">
-        <select id="noteCat" required>
-          <option value="figures">Figures &amp; Data</option>
-          <option value="cases">Recent Cases</option>
-          <option value="vulnerabilities">Vulnerabilities</option>
-          <option value="actors">Actors</option>
-          <option value="capacities">Municipal Capacities</option>
-          <option value="industry50">Industry 5.0</option>
-        </select>
-        <input type="text" id="noteTitle" placeholder="Card title..." required maxlength="70" />
-        <input type="text" id="noteBody" placeholder="Concise evidence or observation..." required maxlength="220" />
-        <button type="submit" class="btn-primary">Pin to Mural</button>
-      </form>
-    </section>
+
+      <aside class="hazard-panel" aria-label="Barranquilla Territorial Hazard Intensity Chart">
+        <div class="hazard-head">
+          <span class="hazard-title">Territorial Hazard Intensity (0–10)</span>
+          <button type="button" id="resetHazardBtn" class="hazard-reset" hidden>Clear filter</button>
+        </div>
+        <div id="hazardChart" class="hazard-bars"></div>
+      </aside>
+    </div>
+
+    <div class="filter-strip-wrap">
+      <nav class="filter-strip" aria-label="Mural pillars">
+        <button type="button" class="pillar-tab active" data-cat="all">All Pillars <span class="tab-count" id="cnt-all">18</span></button>
+        <button type="button" class="pillar-tab" data-cat="figures"><span class="num">01</span> Figures <span class="tab-count" id="cnt-figures">3</span></button>
+        <button type="button" class="pillar-tab" data-cat="cases"><span class="num">02</span> Cases <span class="tab-count" id="cnt-cases">3</span></button>
+        <button type="button" class="pillar-tab" data-cat="vulnerabilities"><span class="num">03</span> Vulnerabilities <span class="tab-count" id="cnt-vulnerabilities">3</span></button>
+        <button type="button" class="pillar-tab" data-cat="actors"><span class="num">04</span> Actors <span class="tab-count" id="cnt-actors">3</span></button>
+        <button type="button" class="pillar-tab" data-cat="capacities"><span class="num">05</span> Capacities <span class="tab-count" id="cnt-capacities">3</span></button>
+        <button type="button" class="pillar-tab" data-cat="industry50"><span class="num">06</span> Industry 5.0 <span class="tab-count" id="cnt-industry50">3</span></button>
+      </nav>
+    </div>
+  </section>
+
+  <main class="canvas-area">
+    <div id="muralCanvas" class="board-canvas" aria-live="polite"></div>
   </main>
 
   <footer class="footer">
-    <span>Course: Humanitarian Smart Cities (203428682) · UNAD ECBTI · Sources: PMGRD Barranquilla, Law 1523/2012, DNP CONPES 4058 (2021), UNGRD PNGRD (2024), Arias-Aranda et al. (2021), Macias Moreira (2023), WEF (2024).</span>
+    <div class="footer-inner">
+      <span>PMGRD Barranquilla · Law 1523/2012 · DNP CONPES 4058 (2021) · UNGRD PNGRD (2024) · Arias-Aranda et al. (2021) · Macias Moreira (2023) · WEF (2024)</span>
+    </div>
   </footer>
+
+  <!-- Detail Drawer Modal -->
+  <div id="detailModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="modal-top">
+        <span id="detailPillar" class="modal-tag"></span>
+        <button type="button" id="closeDetailBtn" class="icon-close" aria-label="Close detail">&times;</button>
+      </div>
+      <h2 id="detailTitle"></h2>
+      <p id="detailBody" class="modal-lead"></p>
+      <div class="modal-section">
+        <h3>Humanitarian Logistics Implication</h3>
+        <p id="detailLogistics"></p>
+      </div>
+      <div class="modal-meta-row">
+        <span id="detailMetric" class="mono-meta"></span>
+        <span id="detailSource" class="mono-meta"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Pin Modal -->
+  <div id="addModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="addModalTitle">
+      <div class="modal-top">
+        <span class="modal-tag">New Board Observation</span>
+        <button type="button" id="closeAddBtn" class="icon-close" aria-label="Close modal">&times;</button>
+      </div>
+      <h2 id="addModalTitle">Pin Evidence to Mural</h2>
+      <form id="noteForm" class="pin-form">
+        <label>
+          <span>Pillar</span>
+          <select id="noteCat" required>
+            <option value="figures">01 · Figures &amp; Data</option>
+            <option value="cases">02 · Recent Cases</option>
+            <option value="vulnerabilities">03 · Vulnerabilities</option>
+            <option value="actors">04 · Key Actors</option>
+            <option value="capacities">05 · Municipal Capacities</option>
+            <option value="industry50">06 · Industry 5.0</option>
+          </select>
+        </label>
+        <label>
+          <span>Title</span>
+          <input type="text" id="noteTitle" placeholder="Concise card headline" required maxlength="72" />
+        </label>
+        <label>
+          <span>Observation &amp; Evidence</span>
+          <textarea id="noteBody" rows="3" placeholder="Factual territorial observation or logistics note..." required maxlength="260"></textarea>
+        </label>
+        <label>
+          <span>Source / Author</span>
+          <input type="text" id="noteSource" placeholder="e.g., Peer observation / OGRD report" maxlength="70" />
+        </label>
+        <div class="form-actions">
+          <button type="button" id="cancelAddBtn" class="btn-ghost">Cancel</button>
+          <button type="submit" class="btn-solid">Pin Card</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
